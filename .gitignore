@@ -1,0 +1,5 @@
+# Virtual Environment
+my_env
+
+# Ignore environment variables
+.env
