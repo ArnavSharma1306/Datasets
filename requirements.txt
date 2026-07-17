@@ -1,0 +1,15 @@
+# Core Data Science Libraries
+pandas
+numpy
+
+# Jupyter Environment
+jupyter
+notebook
+
+# Database Connection (for PostgreSQL/SQL tasks)
+psycopg2-binary
+SQLAlchemy
+
+# Visualization (if you generated graphs in your notebooks)
+matplotlib
+seaborn

@@ -1,5 +1,14 @@
-# Virtual Environment
-my_env
+# Local sandboxes and experiments
+experiments/
+scratch/
+test/
 
-# Ignore environment variables
-.env
+# macOS system files
+.DS_Store
+
+# Python virtual environments and caches
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
