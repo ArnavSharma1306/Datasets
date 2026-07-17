@@ -17,4 +17,4 @@ The analysis is built on the `HR_Analytics.csv` dataset, which consists of 1,481
 *   **Data Visualization & Reporting:** Microsoft Power BI (`HR.pbix`)
 
 ### 📊 Key Insights & Results
-*(Placeholder: Briefly describe 2-3 major findings from your Power BI dashboard here. For example: "The Research & Development department showed the highest retention rate" or "Employees with a 'Travel_Frequently' status had a 15% higher attrition rate.")*
+

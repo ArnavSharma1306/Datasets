@@ -1,6 +1,6 @@
 # 📊 Data Analytics & EDA Portfolio
 
-Welcome to my data analytics portfolio. This repository contains a collection of end-to-end data projects, ranging from raw data ingestion and exploratory data analysis (EDA) using Python, to complex SQL querying and interactive Power BI dashboards.
+ This repository contains a collection of end-to-end data projects, ranging from raw data ingestion and exploratory data analysis (EDA) using Python, to complex SQL querying and interactive Power BI dashboards.
 
 ## 📁 Repository Structure & Projects
 
