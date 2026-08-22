@@ -1,1 +1,14 @@
-test.ipynb
+# Local sandboxes and experiments
+experiments/
+scratch/
+test/
+
+# macOS system files
+.DS_Store
+
+# Python virtual environments and caches
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
